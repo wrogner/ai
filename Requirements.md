@@ -56,7 +56,7 @@ star        &#9734;
 | [danfo.js](https://danfo.jsdata.org/) | manipulate and process structured data | 2025 | https://github.com/javascriptdata/danfojs | &#9744; | https://www.npmjs.com/package/danfojs-node | &#9734;&#9734;&#9734;&#9734;&#9734; |
 | [arquero](https://github.com/uwdata/arquero) | query processing and transformation of array-backed data tables | 2024 | | &#9744; | https://idl.uw.edu/arquero/ | &#9734;&#9734;&#9734;&#9734;&#9734; |
 | **matplotlib** |
-| **[plotly.js](https://plotly.com/javascript/)** | high-level, declarative charting library | 2026 | https://github.com/plotly/plotly.js | &#9744; | | &#9733;&#9733;&#9733;&#9733;&#9734; |
+| **[plotly.js](https://plotly.com/javascript/)** | high-level, declarative charting library | 2026 | https://github.com/plotly/plotly.js | &#9744; | https://plotly.com/javascript/ | &#9733;&#9733;&#9733;&#9733;&#9734; |
 | [Apache ECharts](https://echarts.apache.org/) | Open Source JS Visualization Library | 2025 | https://github.com/apache/echarts | &#9744; | https://github.com/apache?q=echart&type=all&language=&sort= | &#9733;&#9733;&#9733;&#9733;&#9734; |
 | [ObservableHQ](https://observablehq.com/) | JS dashboard library (D3 based) | 2024 | https://github.com/observablehq/plot | &#9744; | | &#9733;&#9733;&#9733;&#9734;&#9734; |
 | [Chart.js](https://chartjs.org/) | Simple yet flexible JS charting library | 2024 | https://github.com/chartjs/Chart.js | &#9744; | | &#9733;&#9733;&#9733;&#9734;&#9734; |
@@ -64,6 +64,7 @@ star        &#9734;
 | [Three.js](https://threejs.org/) | cross-browser, general-purpose 3D library | 2024 | https://github.com/mrdoob/three.js/ | &#9744; | | &#9734;&#9734;&#9734;&#9734;&#9734; |
 | [d3.js](https://d3js.org/) | low-level visualization library | 2024 | https://github.com/d3 | &#9744; | | &#9734;&#9734;&#9734;&#9734;&#9734; |
 | **scikit-learn** |
+| [micro-ml](https://adamperlinski.github.io/micro-ml/) | simple, lean ML library | 2026 | https://github.com/AdamPerlinski/micro-ml | &#9744; |  | &#9733;&#9733;&#9733;&#9734;&#9734; |
 | [ml5.js](https://ml5js.org/) | Friendly machine learning for the web | 2024 | https://github.com/ml5js/ml5-library | &#9744; | https://github.com/ml5js<br>https://github.com/ml5js/ml5-next-gen | &#9734;&#9734;&#9734;&#9734;&#9734; |
 | [scikit.js](https://github.com/javascriptdata/scikit.js) | typescript port of scikit-learn | 2022 | | &#9744; | https://github.com/javascriptdata/scikit.js/blob/main/README.md<br>https://www.npmjs.com/package/scikitjs | &#9734;&#9734;&#9734;&#9734;&#9734; |
 | [Data-aRT](https://github.com/javascriptdata/Data-aRT) | no code data visualisation, analysis | 2021 | | &#9744; | https://data-a-1w5htm2xq-steveoni.vercel.app/ | &#9734;&#9734;&#9734;&#9734;&#9734; |
